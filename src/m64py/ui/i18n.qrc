@@ -2,5 +2,6 @@
   <qresource prefix="/">
     <file>i18n/m64py_en.qm</file>
     <file>i18n/m64py_de_DE.qm</file>
+    <file>i18n/m64py_es.qm</file>
   </qresource>
 </RCC>
